@@ -1,0 +1,93 @@
+[debug] [2025-09-11T14:20:27.280Z] ----------------------------------------------------------------------
+[debug] [2025-09-11T14:20:27.287Z] Command:       C:\Program Files\nodejs\node.exe C:\Users\abiar\AppData\Roaming\npm\node_modules\firebase-tools\lib\bin\firebase.js apps:sdkconfig ios 1:687685322693:ios:50d24797709e30f7b76dac --json
+[debug] [2025-09-11T14:20:27.289Z] CLI Version:   14.16.0
+[debug] [2025-09-11T14:20:27.289Z] Platform:      win32
+[debug] [2025-09-11T14:20:27.289Z] Node Version:  v22.17.0
+[debug] [2025-09-11T14:20:27.290Z] Time:          Thu Sep 11 2025 19:50:27 GMT+0530 (India Standard Time)
+[debug] [2025-09-11T14:20:27.290Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2025-09-11T14:20:27.295Z] >>> [apiv2][query] GET https://firebase-public.firebaseio.com/cli.json [none]
+[debug] [2025-09-11T14:20:28.030Z] Object "" in "firebase.json" has unknown property: {"additionalProperty":"flutter"}
+[debug] [2025-09-11T14:20:28.049Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-09-11T14:20:28.050Z] > authorizing via signed-in user (aruljothinanjappan12@gmail.com)
+[debug] [2025-09-11T14:20:28.061Z] Checked if tokens are valid: false, expires at: 1753539426017
+[debug] [2025-09-11T14:20:28.062Z] Checked if tokens are valid: false, expires at: 1753539426017
+[debug] [2025-09-11T14:20:28.064Z] > refreshing access token with scopes: []
+[debug] [2025-09-11T14:20:28.070Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-09-11T14:20:28.071Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-09-11T14:20:27.309Z] ----------------------------------------------------------------------
+[debug] [2025-09-11T14:20:27.318Z] Command:       C:\Program Files\nodejs\node.exe C:\Users\abiar\AppData\Roaming\npm\node_modules\firebase-tools\lib\bin\firebase.js apps:sdkconfig android 1:687685322693:android:9bade2b6a27c9689b76dac --json
+[debug] [2025-09-11T14:20:27.319Z] CLI Version:   14.16.0
+[debug] [2025-09-11T14:20:27.319Z] Platform:      win32
+[debug] [2025-09-11T14:20:27.319Z] Node Version:  v22.17.0
+[debug] [2025-09-11T14:20:27.319Z] Time:          Thu Sep 11 2025 19:50:27 GMT+0530 (India Standard Time)
+[debug] [2025-09-11T14:20:27.319Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2025-09-11T14:20:27.323Z] >>> [apiv2][query] GET https://firebase-public.firebaseio.com/cli.json [none]
+[debug] [2025-09-11T14:20:28.254Z] Object "" in "firebase.json" has unknown property: {"additionalProperty":"flutter"}
+[debug] [2025-09-11T14:20:28.284Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-09-11T14:20:28.285Z] > authorizing via signed-in user (aruljothinanjappan12@gmail.com)
+[debug] [2025-09-11T14:20:28.293Z] Checked if tokens are valid: false, expires at: 1753539426017
+[debug] [2025-09-11T14:20:28.294Z] Checked if tokens are valid: false, expires at: 1753539426017
+[debug] [2025-09-11T14:20:28.294Z] > refreshing access token with scopes: []
+[debug] [2025-09-11T14:20:28.298Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-09-11T14:20:28.298Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-09-11T14:20:27.427Z] ----------------------------------------------------------------------
+[debug] [2025-09-11T14:20:27.432Z] Command:       C:\Program Files\nodejs\node.exe C:\Users\abiar\AppData\Roaming\npm\node_modules\firebase-tools\lib\bin\firebase.js apps:sdkconfig web 1:687685322693:web:ce3429dd13d733a1b76dac --json
+[debug] [2025-09-11T14:20:27.433Z] CLI Version:   14.16.0
+[debug] [2025-09-11T14:20:27.433Z] Platform:      win32
+[debug] [2025-09-11T14:20:27.433Z] Node Version:  v22.17.0
+[debug] [2025-09-11T14:20:27.434Z] Time:          Thu Sep 11 2025 19:50:27 GMT+0530 (India Standard Time)
+[debug] [2025-09-11T14:20:27.434Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2025-09-11T14:20:27.438Z] >>> [apiv2][query] GET https://firebase-public.firebaseio.com/cli.json [none]
+[debug] [2025-09-11T14:20:28.432Z] Object "" in "firebase.json" has unknown property: {"additionalProperty":"flutter"}
+[debug] [2025-09-11T14:20:28.439Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-09-11T14:20:28.440Z] > authorizing via signed-in user (aruljothinanjappan12@gmail.com)
+[debug] [2025-09-11T14:20:28.447Z] Checked if tokens are valid: false, expires at: 1753539426017
+[debug] [2025-09-11T14:20:28.447Z] Checked if tokens are valid: false, expires at: 1753539426017
+[debug] [2025-09-11T14:20:28.448Z] > refreshing access token with scopes: []
+[debug] [2025-09-11T14:20:28.449Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-09-11T14:20:28.449Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-09-11T14:20:30.498Z] <<< [apiv2][status] GET https://firebase-public.firebaseio.com/cli.json 200
+[debug] [2025-09-11T14:20:30.499Z] <<< [apiv2][body] GET https://firebase-public.firebaseio.com/cli.json {"cloudBuildErrorAfter":1594252800000,"cloudBuildWarnAfter":1590019200000,"defaultNode10After":1594252800000,"minVersion":"3.0.5","node8DeploysDisabledAfter":1613390400000,"node8RuntimeDisabledAfter":1615809600000,"node8WarnAfter":1600128000000}
+[debug] [2025-09-11T14:20:30.714Z] <<< [apiv2][status] GET https://firebase-public.firebaseio.com/cli.json 200
+[debug] [2025-09-11T14:20:30.715Z] <<< [apiv2][body] GET https://firebase-public.firebaseio.com/cli.json {"cloudBuildErrorAfter":1594252800000,"cloudBuildWarnAfter":1590019200000,"defaultNode10After":1594252800000,"minVersion":"3.0.5","node8DeploysDisabledAfter":1613390400000,"node8RuntimeDisabledAfter":1615809600000,"node8WarnAfter":1600128000000}
+[debug] [2025-09-11T14:20:30.732Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-09-11T14:20:30.732Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-09-11T14:20:30.744Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects/-/androidApps/1:687685322693:android:9bade2b6a27c9689b76dac/config [none]
+[debug] [2025-09-11T14:20:30.774Z] <<< [apiv2][status] GET https://firebase-public.firebaseio.com/cli.json 200
+[debug] [2025-09-11T14:20:30.774Z] <<< [apiv2][body] GET https://firebase-public.firebaseio.com/cli.json {"cloudBuildErrorAfter":1594252800000,"cloudBuildWarnAfter":1590019200000,"defaultNode10After":1594252800000,"minVersion":"3.0.5","node8DeploysDisabledAfter":1613390400000,"node8RuntimeDisabledAfter":1615809600000,"node8WarnAfter":1600128000000}
+[debug] [2025-09-11T14:20:30.803Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-09-11T14:20:30.807Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-09-11T14:20:30.807Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-09-11T14:20:30.831Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects/-/iosApps/1:687685322693:ios:50d24797709e30f7b76dac/config [none]
+[debug] [2025-09-11T14:20:30.804Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-09-11T14:20:30.827Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects/-/webApps/1:687685322693:web:ce3429dd13d733a1b76dac/config [none]
+[debug] [2025-09-11T14:20:31.608Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects/-/androidApps/1:687685322693:android:9bade2b6a27c9689b76dac/config 403
+[debug] [2025-09-11T14:20:31.608Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects/-/androidApps/1:687685322693:android:9bade2b6a27c9689b76dac/config {"error":{"code":403,"message":"The caller does not have permission","status":"PERMISSION_DENIED"}}
+[debug] [2025-09-11T14:20:31.609Z] Request to https://firebase.googleapis.com/v1beta1/projects/-/androidApps/1:687685322693:android:9bade2b6a27c9689b76dac/config had HTTP Error: 403, The caller does not have permission
+[debug] [2025-09-11T14:20:31.696Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects/-/iosApps/1:687685322693:ios:50d24797709e30f7b76dac/config 403
+[debug] [2025-09-11T14:20:31.697Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects/-/iosApps/1:687685322693:ios:50d24797709e30f7b76dac/config {"error":{"code":403,"message":"The caller does not have permission","status":"PERMISSION_DENIED"}}
+[debug] [2025-09-11T14:20:31.698Z] Request to https://firebase.googleapis.com/v1beta1/projects/-/iosApps/1:687685322693:ios:50d24797709e30f7b76dac/config had HTTP Error: 403, The caller does not have permission
+[debug] [2025-09-11T14:20:32.382Z] FirebaseError: Request to https://firebase.googleapis.com/v1beta1/projects/-/androidApps/1:687685322693:android:9bade2b6a27c9689b76dac/config had HTTP Error: 403, The caller does not have permission
+    at responseToError (C:\Users\abiar\AppData\Roaming\npm\node_modules\firebase-tools\lib\responseToError.js:52:12)
+    at RetryOperation._fn (C:\Users\abiar\AppData\Roaming\npm\node_modules\firebase-tools\lib\apiv2.js:312:77)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+[error] 
+[error] Error: Failed to get ANDROID app configuration. See firebase-debug.log for more info.
+[debug] [2025-09-11T14:20:32.478Z] FirebaseError: Request to https://firebase.googleapis.com/v1beta1/projects/-/iosApps/1:687685322693:ios:50d24797709e30f7b76dac/config had HTTP Error: 403, The caller does not have permission
+    at responseToError (C:\Users\abiar\AppData\Roaming\npm\node_modules\firebase-tools\lib\responseToError.js:52:12)
+    at RetryOperation._fn (C:\Users\abiar\AppData\Roaming\npm\node_modules\firebase-tools\lib\apiv2.js:312:77)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+[error] 
+[error] Error: Failed to get IOS app configuration. See firebase-debug.log for more info.
+[debug] [2025-09-11T14:20:32.662Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects/-/webApps/1:687685322693:web:ce3429dd13d733a1b76dac/config 403
+[debug] [2025-09-11T14:20:32.662Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects/-/webApps/1:687685322693:web:ce3429dd13d733a1b76dac/config {"error":{"code":403,"message":"The caller does not have permission","status":"PERMISSION_DENIED"}}
+[debug] [2025-09-11T14:20:32.664Z] Request to https://firebase.googleapis.com/v1beta1/projects/-/webApps/1:687685322693:web:ce3429dd13d733a1b76dac/config had HTTP Error: 403, The caller does not have permission
+[debug] [2025-09-11T14:20:33.756Z] FirebaseError: Request to https://firebase.googleapis.com/v1beta1/projects/-/webApps/1:687685322693:web:ce3429dd13d733a1b76dac/config had HTTP Error: 403, The caller does not have permission
+    at responseToError (C:\Users\abiar\AppData\Roaming\npm\node_modules\firebase-tools\lib\responseToError.js:52:12)
+    at RetryOperation._fn (C:\Users\abiar\AppData\Roaming\npm\node_modules\firebase-tools\lib\apiv2.js:312:77)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+[error] 
+[error] Error: Failed to get WEB app configuration. See firebase-debug.log for more info.
